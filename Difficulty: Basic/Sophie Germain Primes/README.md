@@ -1,0 +1,7 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/sophie-germain-prime2014/1?source=explore">Sophie Germain Primes</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">A prime number p is called a Sophie Germain prime if 2 * p + 1 is also a prime number. The number 2 * p + 1 is known as a safe prime.&nbsp;</span><span style="font-size: 18px;">Given an integer n, r</span><span style="font-size: 18px;">eturn all Sophie Germain primes less than n in increasing order.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input: </strong>n = 5
+<strong>Output: </strong>2 3
+<strong>Explanation: </strong>2 and 3 are prime no. and 2 * 2 + 1 = 5 and 3 * 2 + 1 = 7 are also prime number.</span>
+</pre><pre><span style="font-size: 18px;"><strong>Input: </strong>n = 3
+<strong>Output: </strong>2
+<strong>Explanation: </strong>2 is prime number and 2 * 2 + 1 = 5 is also a prime number.</span>
+</pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Prime Number</code>&nbsp;<code>sieve</code>&nbsp;<code>Number Theory</code>&nbsp;<code>Mathematics</code>&nbsp;
