@@ -1,0 +1,5 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/odd-divisors5347/1?source=explore">Odd Divisors</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given a natural number <strong>n</strong>, count numbers from <strong>1 </strong>to <strong>n</strong> that have an <strong>odd</strong> number of divisors.&nbsp; </span></p><p><strong><span style="font-size: 18px;">Examples:</span></strong></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>n = 1
+<strong>Output: </strong>1
+<strong>Explanation: </strong>1 has only one divisor {1}.</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>n = 4
+<strong>Output: </strong>2
+<strong>Explanation:</strong> Numbers with an odd number of divisors are 1 and 4. 1 has 1 divisor {1}, and 4 has 3 divisors {1, 2, 4}.</span></pre><div></div></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;
