@@ -1,0 +1,5 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/ishaans-sum-problem0934/1?source=explore">Sum of b Consecutive Integers</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 14pt;">Given two positive integers <strong>a</strong> and <strong>b</strong>, determine whether a can be expressed as the sum of b consecutive positive integers.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>a = 5, b = 2
+<strong>Output: </strong>true<strong>
+Explanation: </strong>2 + 3 = 5, two consecutive positive integers starting at 2.<br></span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>a = 7, b = 3
+<strong>Output: </strong>false<strong>
+Explanation: </strong>The only candidates are 1 + 2 + 3 = 6 and 2 + 3 + 4 = 9, neither equals 7. Hence, no run of 3 consecutive positive integers sums to 7.</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;<code>series</code>&nbsp;
