@@ -1,0 +1,10 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/maximum-distance3248/1?source=explore">Maximum Distance with Shared Fuel</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 14pt;">Given an integer<strong> n</strong> representing the number of bikes, each bike initially has a full tank of 100 litres of fuel. </span><span style="font-size: 14pt;">Every bike consumes 1 litre of fuel per kilometre, so it can travel 100 km on a full tank.</span></p>
+<p><span style="font-size: 14pt;">All bikes start the journey together and can transfer their remaining fuel to other bikes while moving. </span><span style="font-size: 14pt;">Find the maximum distance that can be covered by making the fuel transfers in the best possible way.</span></p>
+<p><span style="font-size: 14pt;"><strong>Note:</strong> The answer may be a decimal value. Return only its integer part (truncate the fractional part).</span></p>
+<p><strong><span style="font-size: 14pt;">Examples:</span></strong></p>
+<pre><span style="font-size: 14pt;"><strong>Input:</strong> n = 2
+<strong>Output:</strong> 150
+<strong>Explanation:</strong> Both bikes travel 50 km together. At this point, the first bike transfers its remaining fuel to the second bike and stops. The second bike now has a full tank and travels 100 km more. Therefore, the maximum distance covered is 50 + 100 = 150 km.</span></pre>
+<pre><span style="font-size: 14pt;"><strong>Input:</strong> n = 3
+<strong>Output:</strong> 183
+<strong>Explanation:</strong> The 3 bikes travel 33.33 km together. The first bike's remaining fuel is then transferred to the second and third, giving both a full tank. The 2nd and 3rd bikes travel 50 km more together, at which point they have half a tank each. The 2nd bike transfers its fuel to the 3rd, giving it a full tank, which then travels 100 km more. Total distance = 33.33 + 50 + 100 = 183.33, which is truncated to 183.</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;
