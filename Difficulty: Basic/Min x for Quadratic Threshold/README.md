@@ -1,0 +1,8 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/min-value-of-x2252/1?source=explore">Min x for Quadratic Threshold</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given&nbsp;</span><span style="font-size: 14pt;">positive </span><span style="font-size: 18px;">integers <strong>a</strong>, <strong>b</strong>, <strong>c</strong>, and <strong>k</strong>, find the minimum non-negative integer <strong>x </strong>such that ax² + bx + c ≥ k.</span></p>
+<p><span style="font-size: 18px;"><strong>Examples:</strong></span></p>
+<pre><span style="font-size: 18px;"><strong style="font-size: 18px;">Input: </strong><span style="font-size: 18px;">a = 4, b = 6, c = 5, k = 5
+</span><strong style="font-size: 18px;">Output:</strong><span style="font-size: 18px;"> 0
+</span><strong style="font-size: 18px;">Explanation</strong><span style="font-size: 18px;">: For x = 0, the value of 4 * 0² + 6 * 0 + 5 = 5, which satisfies the condition.<br></span></span></pre>
+<pre><span style="font-size: 18px;"><strong>Input: </strong>a = 1, b = 2, c = 3, k = 4 
+<strong>Output:</strong> 1 
+<strong>Explanation</strong>: For x = 0, the value is 3, which is less than 4. For x = 1, the value becomes 6, which satisfies the condition.</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;
