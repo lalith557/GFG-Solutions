@@ -1,0 +1,9 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/smallest-k-digit-number-divisible-by-x2351/1?source=explore">Smallest k Digit Number Divisible by x</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given two integers <strong>x </strong>and <strong>k</strong>, find the smallest k-digit number that is divisible by x. </span></p>
+<p><span style="font-size: 18px;"><strong>Note:</strong> It is guaranteed that the number of digits in x is less than or equal to k.</span></p>
+<p><span style="font-size: 18px;"><strong>Examples:</strong></span></p>
+<pre><span style="font-size: 18px;"><strong style="font-size: 18px;">Input:</strong> </span><span style="font-size: 18px;">x<strong> = </strong>6, k <strong>= </strong>1</span>
+<span style="font-size: 18px;"><strong><span style="font-size: 18px;">Output:</span> </strong></span><span style="font-size: 18px;">6</span>
+<span style="font-size: 18px;"><strong><span style="font-size: 18px;">Explanation:</span> </strong></span><span style="font-size: 18px;">6 is the smallest 1 digit number which is divisible by 6.</span></pre>
+<pre><span style="font-size: 18px;"><strong style="font-size: 18px;">Input:</strong> </span><span style="font-size: 18px;">x<strong> = </strong>5, k<strong> = </strong>2</span>
+<span style="font-size: 18px;"><strong><span style="font-size: 18px;">Output:</span> </strong></span><span style="font-size: 18px;">10</span>
+<span style="font-size: 18px;"><strong><span style="font-size: 18px;">Explanation:</span> </strong></span><span style="font-size: 18px;">10 is the smallest 2 digit number which is divisible by 5.</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;<code>Numbers</code>&nbsp;
