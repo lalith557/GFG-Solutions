@@ -1,0 +1,8 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/generate-all-cyclic-permutations-of-a-number2921/1?source=explore">All Cyclic Permutations of a Number</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 20px;">Given an integer <strong>n</strong>, generate all possible unique cyclic permutations of its digits.&nbsp;</span><span style="font-size: 20px;">A cyclic permutation is obtained by repeatedly moving the last digit of the number to the front. Cyclic permutations containing leading zeros are not allowed.</span></p><p><strong><span style="font-size: 20px;">Examples:</span></strong></p><pre><span style="font-size: 18px;"><strong>Input: </strong>n = 123</span>
+<span style="font-size: 18px;"><strong>Output: </strong>[123, 312, 231]</span>
+<span style="font-size: 18px;"><strong>Explanation: </strong>The cyclic permutations are obtained by repeatedly moving the last digit to the front:
+123 312 231
+Hence, the output is [123, 312, 231].</span>
+</pre><pre><span style="font-size: 18px;"><strong>Input: </strong>n = 5674</span>
+<span style="font-size: 18px;"><strong>Output: </strong>[5674, 4567, 7456, 6745]</span>
+<span style="font-size: 18px;"><strong>Explanation: </strong>For 5674 there are 4 cyclic permutations possible.</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;
